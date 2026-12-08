@@ -1,0 +1,20 @@
+{
+  "name": "prince",
+  "package": "prince",
+  "version": "1.0.0",
+  "title": "مكتبة prince — مكتبة prince للغة APL للغة APL",
+  "description": "مكتبة prince للغة APL. كلمات عربية للغة APL تلف حزمة prince.",
+  "entry": "prince_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prince"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prince"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prince"
+}
