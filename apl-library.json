@@ -3,7 +3,7 @@
  "package": "prince",
  "version": "1.0.0",
  "title": "مكتبة prince للغة APL",
- "description": "مكتبة prince للغة APL. كلمات عربية للغة APL تلف حزمة prince.",
+ "description": "تحليل العوامل بأسماء عربية: PCA والتحليل التطابقي وMFA.",
  "entry": "prince_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
